@@ -1,5 +1,3 @@
-# Density-Based Spatial Clustering of Applications with Noise (DBSCAN)
-
 TODO: DBSCAN is a density based clustered algorithm similar to mean-shift, but with a couple of notable advantages. 
 
 img
