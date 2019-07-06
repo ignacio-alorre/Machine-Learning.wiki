@@ -1,6 +1,6 @@
-TODO: DBSCAN is a density based clustered algorithm similar to mean-shift, but with a couple of notable advantages. 
+Density Based Spatial Clustering of Applications with Noise **(DBSCAN)** is a density-based clustering non-parametric algorithm. Given a set of points in some space, it groups in the same cluster points that are closely packed together (points with many nearby neighbours), marking as outliers points that lie alone in low-density regions (whose nearest neighbours are too far away)
 
-img
+<img src="/ignacio-alorre/ML-Master-Clustering/blob/master/_Images/dbscan/dbscan1.png" alt="dbscan1" width="400"/>
 
 Input:
 
@@ -15,12 +15,14 @@ Output:
 Each object is represented as a numerical point (for example [3,12]) in some space.
 The Neighbourhood of a point is the set of all points that are within the distance N
 
+<img src="/ignacio-alorre/ML-Master-Clustering/blob/master/_Images/dbscan/dbscan2.png" alt="dbscan2" width="400"/>
+
 Each point is labelled as:
 * **Core Point**: This type of points has at least minpts in their neighbourhood
 * **Border Point**: This are non Core Points, which has at least a Core Point within their neighbourhood
 * **Noise Point**: Is neither a Core or Border Point. They represent outliers.
 
-img
+<img src="/ignacio-alorre/ML-Master-Clustering/blob/master/_Images/dbscan/dbscan3.png" alt="dbscan3" width="400"/>
 
 Algorithm:
 
@@ -50,10 +52,10 @@ Benefits:
 Drawbacks
 * Sensitive to parameter choice (N, minpts). For example, in the case N is too small, a sparse cluster will be labelled as noise. However if N is too large, dense clusters may be merged together.
 
-img
+<img src="/ignacio-alorre/ML-Master-Clustering/blob/master/_Images/dbscan/dbscan4.png" alt="dbscan4" width="400"/>
 
 
-
-**Sources**<br>:
+**Sources:**<br>
 https://towardsdatascience.com/the-5-clustering-algorithms-data-scientists-need-to-know-a36d136ef68
 https://www.youtube.com/watch?v=5E097ZLE9Sg
+https://en.wikipedia.org/wiki/DBSCAN
