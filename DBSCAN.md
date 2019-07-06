@@ -1,4 +1,4 @@
-Density Based Spatial Clustering of Applications with Noise **(DBSCAN)** is a density-based clustering non-parametric algorithm. Given a set of points in some space, it groups in the same cluster points that are closely packed together (points with many nearby neighbours), marking as outliers points that lie alone in low-density regions (whose nearest neighbours are too far away)
+**Density Based Spatial Clustering of Applications with Noise (DBSCAN)** is a density-based clustering non-parametric algorithm. Given a set of points in some space, it groups in the same cluster points that are closely packed together (points with many nearby neighbours), marking as outliers points that lie alone in low-density regions (whose nearest neighbours are too far away)
 
 <img src="/ignacio-alorre/ML-Master-Clustering/blob/master/_Images/dbscan/dbscan1.png" alt="dbscan1" width="400"/>
 
