@@ -56,6 +56,6 @@ Drawbacks
 
 
 **Sources:**<br>
-https://towardsdatascience.com/the-5-clustering-algorithms-data-scientists-need-to-know-a36d136ef68
-https://www.youtube.com/watch?v=5E097ZLE9Sg
-https://en.wikipedia.org/wiki/DBSCAN
+* https://towardsdatascience.com/the-5-clustering-algorithms-data-scientists-need-to-know-a36d136ef68
+* https://www.youtube.com/watch?v=5E097ZLE9Sg
+* https://en.wikipedia.org/wiki/DBSCAN
