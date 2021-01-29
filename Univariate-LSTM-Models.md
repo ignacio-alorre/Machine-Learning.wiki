@@ -1,11 +1,16 @@
 
-### Univariate LSTM Models
-
 Used to model univariate time series forecasting problems. That is a single series of observations and a model is required to learn from past observations to predict the next value in the sequence.
+
+* 1- Data Preparation
+* 2- Vanilla LSTM
+* 3- Stacked LSTM
+* 4- Bidirectional LSTM
+* 5- CNN LSTM
+* 6- ConvLSTM
 
 **Note** Each of the models are demonstrated for **one-step** univariate time series forecasting, but can easily be adapted and used as the input part of a model for other types of time series forecasting
 
-### Data Preparation
+### 1- Data Preparation
 
 The LSTM model will learn function that maps a sequence of past observations as input to an output observation. As such, the sequence of observations must be transformed into multiple examples from which the LSTM can learn.
 
@@ -70,7 +75,7 @@ Output would be
 [60 70 80] 90
 ```
 
-### Vanilla LSTM
+### 2- Vanilla LSTM
 
 **<u>Model Definition</u>**<br>
 
@@ -120,7 +125,7 @@ yhat = model.predict(x_input, verbose=0)
 
 Entire Example- TODO
 
-### Stacked LSTM
+### 3- Stacked LSTM
 
 Multiple hidden LSTM layers can be stacked one on top of another in what is referred to as a Stacked LSTM model.
 
@@ -139,7 +144,7 @@ model.add(Dense(1))
 model.compile(optimizer='adam', loss='mse')
 ```
 
-### Bidirectional LSTM
+### 4- Bidirectional LSTM
 
 On some sequence prediction problems, it can be beneficial to allow the LSTM model to learn the input sequence both forward and backwards and concatenate both interpretations. This is called [Bidirectional LSTM](https://machinelearningmastery.com/develop-bidirectional-lstm-sequence-classification-python-keras/)
 
@@ -155,7 +160,7 @@ model.add(Dense(1))
 model.compile(optimizer='adam', loss='mse')
 ```
 
-### CNN LSTM
+### 5- CNN LSTM
 
 A convolutional neural network(CNN) is a type of neural network developed for working with two-dimensional image data. The CNN can be very effective at automatically extracting and learning features from one-dimensional sequence data such as univariate time series data.
 
@@ -212,7 +217,7 @@ The number of *filters* is the number of reads or interpretations of the input s
 
 Entire Example- TODO
 
-### ConvLSTM
+### 6- ConvLSTM
 
 It is a type of LSTM related to the CNN-LSTM, where the convolutional reading of input is built directly into each LSTM unit.
 
@@ -250,11 +255,6 @@ We  can define the ConvLSTM as a single layer in terms of the number of filters 
 The output of the model must be flattened before it can be interpreted and a prediction made.
 
 Complete Example TODO
-
-
-
-
-
 
 **Sources**
 * https://machinelearningmastery.com/how-to-develop-lstm-models-for-time-series-forecasting/
