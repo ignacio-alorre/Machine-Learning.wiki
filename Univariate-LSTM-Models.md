@@ -123,7 +123,7 @@ x_input = x_input.reshape((1, n_steps, n_features))
 yhat = model.predict(x_input, verbose=0)
 ```
 
-[Template](https://github.com/ignacio-alorre/Machine-Learning/blob/master/Templates/LSTM/LSTM_Univariate.py)
+[Template](https://github.com/ignacio-alorre/Machine-Learning/blob/master/Templates/LSTM/LSTM_Univar_Vanilla.py)
 
 ### 3- Stacked LSTM
 
@@ -215,7 +215,7 @@ The number of *filters* is the number of reads or interpretations of the input s
 
 * Next, we can define the LSTM part of the model that interprets the CNN model’s read of the input sequence and makes a prediction.
 
-[Template](https://github.com/ignacio-alorre/Machine-Learning/blob/master/Templates/LSTM/CNN_LSTM.py)
+[Template](https://github.com/ignacio-alorre/Machine-Learning/blob/master/Templates/LSTM/LSTM_Univar_CNN.py)
 
 ### 6- ConvLSTM
 
@@ -254,7 +254,7 @@ We  can define the ConvLSTM as a single layer in terms of the number of filters 
 
 The output of the model must be flattened before it can be interpreted and a prediction made.
 
-[Template](https://github.com/ignacio-alorre/Machine-Learning/blob/master/Templates/LSTM/ConvLSTM.py)
+[Template](https://github.com/ignacio-alorre/Machine-Learning/blob/master/Templates/LSTM/LSTM_Univar_Conv.py)
 
 **Sources**
 * https://machinelearningmastery.com/how-to-develop-lstm-models-for-time-series-forecasting/
