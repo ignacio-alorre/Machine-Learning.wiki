@@ -1,12 +1,12 @@
 
 Used to model univariate time series forecasting problems. That is a single series of observations and a model is required to learn from past observations to predict the next value in the sequence.
 
-* 1- Data Preparation
-* 2- Vanilla LSTM
-* 3- Stacked LSTM
-* 4- Bidirectional LSTM
-* 5- CNN LSTM
-* 6- ConvLSTM
+* 1- [Data Preparation](https://github.com/ignacio-alorre/Machine-Learning/wiki/Univariate-LSTM-Models#1--data-preparation)
+* 2- [Vanilla LSTM](https://github.com/ignacio-alorre/Machine-Learning/wiki/Univariate-LSTM-Models#2--vanilla-lstm)
+* 3- [Stacked LSTM](https://github.com/ignacio-alorre/Machine-Learning/wiki/Univariate-LSTM-Models#3--stacked-lstm)
+* 4- [Bidirectional LSTM](https://github.com/ignacio-alorre/Machine-Learning/wiki/Univariate-LSTM-Models#4--bidirectional-lstm)
+* 5- [CNN LSTM](https://github.com/ignacio-alorre/Machine-Learning/wiki/Univariate-LSTM-Models#5--cnn-lstm)
+* 6- [ConvLSTM](https://github.com/ignacio-alorre/Machine-Learning/wiki/Univariate-LSTM-Models#6--convlstm)
 
 **Note** Each of the models are demonstrated for **one-step** univariate time series forecasting, but can easily be adapted and used as the input part of a model for other types of time series forecasting
 
@@ -123,7 +123,7 @@ x_input = x_input.reshape((1, n_steps, n_features))
 yhat = model.predict(x_input, verbose=0)
 ```
 
-Entire Example- TODO
+[Template](https://github.com/ignacio-alorre/Machine-Learning/blob/master/Templates/LSTM/LSTM_Univariate.py)
 
 ### 3- Stacked LSTM
 
@@ -215,7 +215,7 @@ The number of *filters* is the number of reads or interpretations of the input s
 
 * Next, we can define the LSTM part of the model that interprets the CNN model’s read of the input sequence and makes a prediction.
 
-Entire Example- TODO
+[Template](https://github.com/ignacio-alorre/Machine-Learning/blob/master/Templates/LSTM/CNN_LSTM.py)
 
 ### 6- ConvLSTM
 
@@ -254,7 +254,7 @@ We  can define the ConvLSTM as a single layer in terms of the number of filters 
 
 The output of the model must be flattened before it can be interpreted and a prediction made.
 
-Complete Example TODO
+[Template](https://github.com/ignacio-alorre/Machine-Learning/blob/master/Templates/LSTM/ConvLSTM.py)
 
 **Sources**
 * https://machinelearningmastery.com/how-to-develop-lstm-models-for-time-series-forecasting/
