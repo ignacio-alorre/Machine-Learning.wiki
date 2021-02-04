@@ -2,8 +2,8 @@ Multivariate time series data means data where there is more than one observatio
 
 There are two main models that we may require with multivariate time series data:
 
-* Multiple Input Series
-* Multiple Parallel Series
+* [Multiple Input Series](https://github.com/ignacio-alorre/Machine-Learning/wiki/Multivariate-LSTM-Models#multiple-input-series)
+* [Multiple Parallel Series](https://github.com/ignacio-alorre/Machine-Learning/wiki/Multivariate-LSTM-Models#multiple-parallel-series)
 
 ### Multiple Input Series
 
