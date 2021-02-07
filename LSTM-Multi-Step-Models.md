@@ -1,7 +1,8 @@
 A time series forecasting problem that requires a prediction of multiple time steps into the future can be referred to as multi-step time series forecasting. Specifically, these are problems where the forecast horizon or interval is more than one time step. There are two main types of LSTM models that can be used for multi-step forecasting, they are:
 
-* Vector Output Model
-* Encoder-Decoder Model
+* [Data Preparation](https://github.com/ignacio-alorre/Machine-Learning/wiki/LSTM-Multi-Step-Models#data-preparation)
+* [Vector Output Model](https://github.com/ignacio-alorre/Machine-Learning/wiki/LSTM-Multi-Step-Models#vector-output-model)
+* [Encoder-Decoder Model](https://github.com/ignacio-alorre/Machine-Learning/wiki/LSTM-Multi-Step-Models#encoder-decoder-model)
 
 ### Data Preparation
 
