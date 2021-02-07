@@ -4,7 +4,7 @@ A time series forecasting problem that requires a prediction of multiple time st
 * [Vector Output Model](https://github.com/ignacio-alorre/Machine-Learning/wiki/LSTM-Multi-Step-Models#vector-output-model)
 * [Encoder-Decoder Model](https://github.com/ignacio-alorre/Machine-Learning/wiki/LSTM-Multi-Step-Models#encoder-decoder-model)
 
-### Data Preparation
+### 1- Data Preparation
 
 As with one-step forecasting, a time series used for multi-step time series forecasting must be split into samples with input and output components. Both the input and output components will be comprised of multiple time steps and may or may not have the same number of steps. For example, given the univariate time series:
 
@@ -92,7 +92,7 @@ The output will be
 [50 60 70] [80 90]
 ```
 
-### Vector Output Model
+### 2- Vector Output Model
 
 The LSTM can output a vector directly that can be interpreted  as a multi-step forecast. The prepared samples must first be reshaped. The LSTM expects data to have a three-dimensional structure of *samples*, *timesteps*, *features*. In this case we only have one feature so the reshape would be:
 
@@ -130,7 +130,7 @@ We would expect the predicted output to be:
 
 [Template](https://github.com/ignacio-alorre/Machine-Learning/blob/master/Templates/LSTM/LSTM_Univar_Multistep_Stacked.py)
 
-### Encoder-Decoder Model
+### 3- Encoder-Decoder Model
 
 A model specifically developed for forecasting variable length output sequences is called the [Encoder-Decoder LSTM](https://machinelearningmastery.com/encoder-decoder-long-short-term-memory-networks/). The model was designed for prediction problems where there are both input and output sequences, so-called sequence-to-sequence, or seq2seq problems, such as translating text from one language to another. This model is comprised of two sub-models: the encoder and the decoder. 
 
